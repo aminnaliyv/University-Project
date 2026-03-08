@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1764530616 source:c:\users\ae500\desktop\dadadas\main.c
+	"my_lib.h"
+	<stdio.h>
+
+1764526101 c:\users\ae500\desktop\dadadas\my_lib.h
+

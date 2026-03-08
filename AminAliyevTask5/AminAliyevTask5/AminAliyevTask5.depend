@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1765213686 source:c:\users\ae500\desktop\aminaliyevtask5\main.cpp
+	<iostream>
+	<string>
+	<stdexcept>
+	<limits>
+
